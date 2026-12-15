@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Landing page
+- Keep the promotional landing page in src/routes/index.tsx; use semantic tokens in src/styles.css for the warm editorial design.
+- Route every acquisition CTA to the single destination declared in the home route, so all placements stay consistent.
+- Use native details/summary for FAQs and do not invent member counts, user testimonials, pricing or platform security claims.
+- Keep app imagery in CDN asset pointers and label illustrative AI imagery so it is not presented as a member profile.
