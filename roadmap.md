@@ -4,4 +4,5 @@
 - [x] Sprawdzić wszystkie przekierowania i widok na telefonie.
 - [x] Udostępnić stronę promocyjną pod adresem /profil.
 - [x] Sprawdzić działanie /profil oraz przekierowań przycisków.
-- [ ] Zweryfikować www i bez www po podłączeniu domeny — brak adresu domeny, podłączenia i publikacji.
+- [ ] Podłączyć domenę luv-verlive.pl (www i bez www) — bloker: darmowy plan nie pozwala podłączyć domeny własnej.
+- [ ] Zweryfikować www i bez www po podłączeniu domeny i publikacji strony.
